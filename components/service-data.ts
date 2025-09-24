@@ -1,0 +1,183 @@
+// components/services-data.ts
+import { Code, Brain, Globe, Shield, Blocks, Rocket } from "lucide-react";
+
+export const services = [
+  {
+    icon: Code,
+    title: "Custom Software Development",
+    description:
+      "From backend systems to cross-platform apps, we architect enterprise-grade solutions tailored to your ecosystem.",
+    image:
+      "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=2069&q=80",
+    features: [
+      "Web, mobile, and cloud platforms",
+      "API-first architecture",
+      "AI/ML integrations",
+      "DevOps and deployment pipelines",
+    ],
+    details: [
+      "Full-stack web applications with modern frameworks",
+      "Cross-platform mobile apps for iOS and Android",
+      "Cloud-native architecture on AWS, Azure, GCP",
+      "Microservices and serverless implementations",
+      "Legacy system modernization and migration",
+      "Performance optimization and scalability planning",
+    ],
+    technologies: [
+      "React",
+      "Node.js",
+      "Python",
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "PostgreSQL",
+      "MongoDB",
+      "GraphQL",
+      "TypeScript",
+    ],
+  },
+  {
+    icon: Brain,
+    title: "Artificial Intelligence Solutions",
+    description:
+      "We design ethical, adaptive, and context-aware AI models - transforming how systems think, respond, and learn.",
+    image:
+      "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
+    features: [
+      "Predictive analytics & automation",
+      "Gaze/emotion/user behavior interpretation",
+      "Model training, validation & deployment",
+      "AI + human interaction frameworks",
+    ],
+    details: [
+      "Custom machine learning model development",
+      "Computer vision and image recognition systems",
+      "Natural language processing and chatbots",
+      "Predictive analytics for business intelligence",
+      "AI-powered automation and workflow optimization",
+      "Ethical AI implementation with bias detection",
+    ],
+    technologies: [
+      "TensorFlow",
+      "PyTorch",
+      "OpenAI",
+      "Hugging Face",
+      "scikit-learn",
+      "OpenCV",
+      "NLTK",
+      "MLflow",
+      "Jupyter",
+      "CUDA",
+    ],
+  },
+  {
+    icon: Globe,
+    title: "IoT & Embedded Systems",
+    description: "BREXE delivers intelligent orchestration for connected devices, sensors, and smart environments.",
+    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
+    features: [
+      "Device firmware and control logic",
+      "Real-time multi-device sync",
+      "Edge computing frameworks",
+      "Secure IoT network layers",
+    ],
+    details: [
+      "Custom firmware development for embedded devices",
+      "IoT platform architecture and implementation",
+      "Real-time data processing and analytics",
+      "Edge computing solutions for low-latency applications",
+      "Industrial IoT systems for manufacturing",
+      "Smart home and building automation systems",
+    ],
+    technologies: [
+      "Arduino",
+      "Raspberry Pi",
+      "ESP32",
+      "LoRaWAN",
+      "MQTT",
+      "CoAP",
+      "Zigbee",
+      "Bluetooth",
+      "5G",
+      "Edge AI",
+    ],
+  },
+  {
+    icon: Shield,
+    title: "Cybersecurity & Privacy Engineering",
+    description:
+      "Digital security starts at the foundation. We help organizations secure their platforms and protect their users.",
+    image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
+    features: [
+      "Threat modeling and architecture review",
+      "Secure authentication flows",
+      "Data masking, encryption, and privacy logic",
+      "Regulatory advisory (GDPR, ePrivacy, etc.)",
+    ],
+    details: [
+      "Comprehensive security audits and penetration testing",
+      "Zero-trust architecture implementation",
+      "Identity and access management systems",
+      "Data encryption and privacy-preserving technologies",
+      "Compliance frameworks (GDPR, HIPAA, SOC2)",
+      "Incident response and security monitoring",
+    ],
+    technologies: ["OAuth", "JWT", "AES", "RSA", "TLS", "VPN", "SIEM", "Vault", "Keycloak", "OWASP"],
+  },
+  {
+    icon: Blocks,
+    title: "Blockchain-Enabled Systems",
+    description:
+      "We develop blockchain-powered modules that introduce transparency, traceability, and smart automation.",
+    image:
+      "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
+    features: [
+      "Smart contract development",
+      "Verifiable data & access trails",
+      "Decentralized identity & access control",
+      "Tokenized systems & ledgers",
+    ],
+    details: [
+      "Smart contract development and auditing",
+      "DeFi protocol design and implementation",
+      "NFT marketplaces and digital asset platforms",
+      "Supply chain transparency solutions",
+      "Decentralized identity management systems",
+      "Cross-chain interoperability solutions",
+    ],
+    technologies: [
+      "Solidity",
+      "Ethereum",
+      "Polygon",
+      "Hyperledger",
+      "IPFS",
+      "Web3.js",
+      "Truffle",
+      "Hardhat",
+      "MetaMask",
+      "Chainlink",
+    ],
+  },
+  {
+    icon: Rocket,
+    title: "Innovation Lab & IP Consulting",
+    description: "We collaborate with select partners on cutting-edge research and development initiatives.",
+    image:
+      "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
+    features: [
+      "Product prototyping and R&D",
+      "Deep-tech innovation strategies",
+      "Licensing our proprietary IP",
+      "Building white-label tech under NDA",
+    ],
+    details: [
+      "Rapid prototyping and proof-of-concept development",
+      "Patent research and intellectual property strategy",
+      "Technology transfer and licensing agreements",
+      "Innovation workshops and design thinking sessions",
+      "Startup incubation and acceleration programs",
+      "Research collaboration with universities and institutes",
+    ],
+    technologies: ["3D Printing", "CAD", "Figma", "Unity", "Blender", "MATLAB", "LabVIEW", "Git", "Jira", "Confluence"],
+  },
+];
